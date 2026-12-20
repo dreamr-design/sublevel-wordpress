@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title><![CDATA[Sublevel Audio]]></title>
+  <link>https://example.org</link>
+  <description><![CDATA[A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple]]></description>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.org</wp:base_site_url>
+  <wp:base_blog_url>https://example.org</wp:base_blog_url>
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login><![CDATA[admin]]></wp:author_login>
+    <wp:author_display_name><![CDATA[Sublevel Audio]]></wp:author_display_name>
+  </wp:author>
+  <item>
+    <title><![CDATA[Sublevel Audio · Sample packs and DJ tools for after dark]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[home]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Pricing · Sublevel Audio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[pricing]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[About · Sublevel Audio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[about]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Contact · Sublevel Audio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Blog · Sublevel Audio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[blog]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[How we built Velvet Rooms in one Montréal winter]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Velvet Rooms started with a broken radiator. The Montréal room sits on the third floor of an old textile building on avenue de Gaspé, and in January the heat comes on in bursts. Our tape machine, a 1978 half-inch eight-track, only holds its speed once the room is warm. So for twelve weeks we started every session the same way: radiator on, kettle on, wait for the reels to settle.</p>
+<p>That waiting set the tempo of the whole pack. Deep house rewards patience, and the 186 sounds in Velvet Rooms are the slowest thing we have released: chords that take four bars to open, basslines that sit behind the kick instead of on it, and drums recorded at the edge of the beat.</p>
+
+<h2>The wall of keys</h2>
+<p>The room has a wall of keyboards we have collected since 2019: a Rhodes Mark I with a cracked lid, a Wurlitzer 200A, a Hammond M-3 and a Farfisa that one of our producers found at a church sale in Verdun. Every chord loop in the pack was played on one of them, by hand, at the tempo you hear it.</p>
+<p>We recorded each part three ways: direct, through the Leslie, and through the tape machine at 15 inches per second. The tape versions are the ones we kept most often. They round off the top of the Rhodes in a way no plugin we own quite manages, and they hold the low end of the organ together when you pitch it down a semitone.</p>
+
+<h2>Why everything ships dry</h2>
+<p>The tempting thing with a pack like this is to drown it in reverb so it sounds finished in the preview. We did the opposite. Every loop in Velvet Rooms ships dry, with a wet version beside it, because the room you mix in is your decision.</p>
+<blockquote><p>A sample pack should sound like a session you were invited to, not a track somebody else already finished.</p></blockquote>
+<p>Kasper mastered the pack in Rotterdam against the rest of the library, so a Velvet Rooms chord sits at the same level as a Concrete Choir top or a Soft Machinery shaker. You should be able to drop it next to anything else we have made and only touch the fader.</p>
+
+<h3>What is in the folder</h3>
+<ul>
+  <li>64 chord loops on Rhodes, Wurlitzer, Hammond and Farfisa, dry and wet</li>
+  <li>38 basslines, recorded on a Juno-106 and a borrowed upright</li>
+  <li>52 drum loops and tops, cut to phrase at 120 to 124 BPM</li>
+  <li>32 one-shots: stabs, organ hits and tape noise</li>
+</ul>
+<p>Every file is labelled with tempo and key, mostly A minor and C major, so the Booth's key finder and the Camelot wheel line it up with your crate the moment it lands. If you want to hear the pack before you spend a credit, every loop previews in key and at your project tempo on the <a href="{theme:url:/}#packs">sounds page</a>.</p>
+<p>The radiator still bursts on in January. We are already warming the reels for the next one.</p>
+<p><em>Sol Marchetti, studio lead, Montréal</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[186 deep house sounds through a wall of Rhodes, two organs and a tape machine that only works when the radiator is on.]]></excerpt:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[velvet-rooms]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/velvet-rooms.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[An audio waveform played partway through, under a warm orange glow and a haze of indigo light]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Mixing in key without staring at the wheel]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>I built the key finder in the Booth over one weekend in 2024 and then spent two years making it right, so I have looked at the Camelot wheel more than anyone should. Here is the thing I tell every DJ who asks about it: the wheel is a map, not a rule. You should know it well enough that you stop looking at it.</p>
+
+<h2>The wheel in one paragraph</h2>
+<p>Every key gets a number from 1 to 12 and a letter, A for minor and B for major. A minor is 8A. Its relative major, C major, is 8B. Keys that sit next to each other on the wheel share six of their seven notes, so they blend without clashing. That gives you three safe moves from any track: one step clockwise, one step anticlockwise, or straight across from A to B. Everything else is a choice, not a mistake.</p>
+
+<h2>Move one: stay put, change the energy</h2>
+<p>The easiest move is no move. Two tracks in 8A will always blend, so the interest has to come from somewhere else. I use the energy readout in the Booth here. A run of three tracks in the same key, at energy 5, 6 and then 8, feels like the room is climbing, even though harmonically nothing happened.</p>
+
+<h2>Move two: step clockwise to lift</h2>
+<p>One step clockwise, 8A to 9A, raises the key by a fifth. On a big system it sounds like the lights came up a notch. I save it for the moment after a breakdown, and I never do it more than twice in a row, because three lifts in a row start to sound like a key change in a pop song.</p>
+
+<h2>Move three: cross over to change the mood</h2>
+<p>Going straight across, 8A to 8B, keeps every note and swaps the mood from minor to major. It is the move for the end of a set, around five, when the room wants something warm. Velvet Rooms is mostly A minor and C major for exactly this reason: Sol wrote it to sit on both sides of 8.</p>
+
+<blockquote><p>Three moves, used on purpose, will carry four hours. Twelve moves, used because the wheel allowed them, will not carry one.</p></blockquote>
+
+<h2>When to ignore it</h2>
+<ul>
+  <li>Drums-only tracks and DJ tools have no key worth matching. Mix them anywhere.</li>
+  <li>A short, loud clash can be the point. Cut on the one, and do not blend.</li>
+  <li>If the key finder says a track is 8A and your ears say otherwise, trust your ears and change the tag.</li>
+</ul>
+<p>You can try the wheel live on the <a href="{theme:url:/}#tools">DJ tools</a> section, and the Booth plan runs the finder over your whole crate offline, about 400 tracks a minute.</p>
+<p><em>Noor Haddad, Booth lead, Rotterdam</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[The Camelot wheel is a map, not a rule. Three moves that keep a four-hour set moving without a single clash.]]></excerpt:encoded>
+    <wp:post_id>7</wp:post_id>
+    <wp:post_date><![CDATA[2026-09-30 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-09-30 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[mixing-in-key]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/mixing-in-key.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A wheel of twelve key positions around a glowing orange disc, three neighboring ones lit and joined by an arc]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Why every loop we sell ships dry]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>I master every pack we release, in a small room in Montréal with a pair of speakers I trust and a pair of headphones I do not. The first thing I check on any new pack is not the level or the low end. It is whether the loops are dry. If they are not, the pack goes back to its producer before I touch anything else.</p>
+
+<h2>What dry means here</h2>
+<p>Dry at Sublevel means no reverb, no delay and no room sound added after the recording. It does not mean dead. A Rhodes recorded in Sol's room still has that room in it, because the microphone was in the room. A drum loop still has its compression and saturation, because that is part of the drum. What we leave out is the space around the sound, the part that tells your ear where it was played.</p>
+<p>That space is yours to decide. Your track already has a room, built from your reverb, your delays and your other sounds. A loop that arrives with its own big plate on it is a loop from a different room, and the two fight. You hear it as mud in the low mids and a smear on every transient.</p>
+
+<blockquote><p>Reverb is a decision about your room. We are not in your room.</p></blockquote>
+
+<h2>So why ship wet versions at all</h2>
+<p>Because previews matter, and because sometimes the wet version is the idea. When Aiko builds a one-shot with a long tail on purpose, the tail is the sound. When a chord loop only makes sense drenched, the producer is allowed to say so. In those cases the wet file sits next to the dry one, named the same, with "wet" on the end. Every wet file in the library has a dry twin. Not every dry file has a wet one.</p>
+
+<h2>What I do to every pack</h2>
+<ul>
+  <li>Level every loop to the same loudness as the rest of the library, so a 2018 loop and one from last week sit together.</li>
+  <li>Trim every file to the bar, so a four-bar loop is exactly four bars at its tempo.</li>
+  <li>Check every file in mono, on the club rig in Rotterdam, by video call when I cannot be there.</li>
+  <li>Leave the low end alone below 40 Hz unless it is clearly a mistake. Your kick decides that, not mine.</li>
+</ul>
+<p>Halfstep Haze, my own drum and bass pack, went through exactly the same steps, and Sol sent three of its loops back to me for reverb I had forgotten was on the bus. Nobody is exempt.</p>
+<p>Every loop previews dry by default, in key and at your tempo, on the <a href="{theme:url:/}#packs">sounds page</a>.</p>
+<p><em>Kasper Lind, mastering, Montréal</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Reverb is a decision about your room, not ours. What dry means at Sublevel, and why the wet versions sit beside it.]]></excerpt:encoded>
+    <wp:post_id>8</wp:post_id>
+    <wp:post_date><![CDATA[2026-08-20 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-08-20 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[why-loops-ship-dry]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/why-loops-ship-dry.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[An orange sun half set behind a flat, bright horizon line, with an indigo sky above and plain black below]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[What royalty-free means when a label signs your track]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Part of my job is signing producers, so I see the moment from both sides. Somebody sends a demo, the label loves it, and a week later a contract arrives with a sample clearance schedule attached. For a lot of first-time producers, that page is the most frightening thing in the whole deal. It does not need to be.</p>
+
+<h2>What the label is asking</h2>
+<p>A label asking about samples wants to know one thing: that nobody will turn up after release with a claim on the money. They are not judging you for using samples. Most of the records on our own label use them. They want proof that every sound in the track is either yours or licensed to you in a way that survives a release.</p>
+
+<h2>What our licence covers</h2>
+<p>Every sound you download from Sublevel, with a credit or as part of a single pack, comes with the same licence. It is one paragraph, and in plain terms it lets you:</p>
+<ul>
+  <li>release the sound inside your own music, on any label, in any format;</li>
+  <li>use it in remixes, DJ sets, film and game scores, adverts and client work;</li>
+  <li>keep all of it forever, even if you cancel your plan;</li>
+  <li>owe us nothing, however many streams or syncs the track gets.</li>
+</ul>
+<p>There is no revenue share, no clearance form to fill in with us, and no need to credit us, though the producers always like it when you do.</p>
+
+<blockquote><p>If a rule needs a lawyer to read, we rewrite it. That includes the rule a label's lawyer will read.</p></blockquote>
+
+<h2>What to send</h2>
+<p>When a label asks, send three things. First, a list of every Sublevel sound in the track, by file name. Our file names carry the pack's catalogue number, so a lawyer can see at a glance that "SL-041 Concrete Choir top 07, D min" came from us. Second, your download history, which stays in your account for as long as you have one, cancelled or not. Third, a link to the licence itself, on the <a href="{theme:url:/pricing/}#faq">pricing page</a>. In four years of doing this, no label has ever asked for a fourth.</p>
+
+<h2>The one thing you cannot do</h2>
+<p>You cannot resell or give away the sounds on their own. That means no uploading a Sublevel loop to another sample site, no putting our one-shots inside a pack of your own, and no sharing the folder with your crew. Inside your music, anything goes. On their own, the sounds belong to the producers who made them, and half of every credit you spend goes to them.</p>
+<p>If a label sends you a question this post does not answer, forward it to us through the <a href="{theme:url:/contact/}">contact page</a>. A producer reads every message, and the licence questions come to me.</p>
+<p><em>Dayo Adeyemi, A&amp;R, London</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[A label wants your record and its lawyer wants a list of every sample in it. What to send, what our licence covers, and the one thing it does not.]]></excerpt:encoded>
+    <wp:post_id>9</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-11 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-11 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[clearing-your-samples]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/clearing-your-samples.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A gray audio waveform with one short sample in the middle marked off and lit up in orange]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Recording the N29 night bus for Low Light Garage]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>The N29 runs from Trafalgar Square to Enfield all night, and for most of my twenties it was how I got home from a club. Somewhere around the hundredth ride I noticed the bus had a groove. The indicator ticks at roughly 132 beats a minute. The doors hiss on the off-beat. The engine hums a low G when it idles at a red light. That is a UK garage tempo, with a bassline already in it.</p>
+<p>So last winter I went back with a recorder and wrote Low Light Garage around it.</p>
+
+<h2>Gear, and asking first</h2>
+<p>I kept the kit small enough to fit in a coat pocket: a Zoom H5 with the X/Y capsule, a pair of in-ear binaural mics for the long takes, and a bag of spare batteries, because the cold on the top deck eats them in an hour. Before every session I asked the driver. Most said yes. A few asked what it was for, and one, a driver called Femi on the Wood Green shift, ended up suggesting where to sit so the engine came through the floor. He is thanked in the pack notes.</p>
+<p>Over eleven nights I recorded about nine hours of audio, almost all of it between one and four in the morning, when the bus is quiet enough that the machine is louder than the passengers.</p>
+
+<h2>From hiss to swing</h2>
+<p>Garage lives on swing, and a bus does not swing on its own. The work was finding sounds that could be pushed late without falling apart. Door hiss turned out to be perfect for this. Cut short, it sits behind the hat like a shaker, and you can drag it 30 milliseconds late and it still reads as on the beat.</p>
+<ul>
+  <li>The indicator became a closed hat, tuned down two semitones.</li>
+  <li>The stop bell became a stab, layered with a Juno chord in F minor.</li>
+  <li>The engine idle became three of the sub basslines, pitched to G minor.</li>
+  <li>The Oyster card reader, which beeps in a near-perfect A flat, became a lead.</li>
+</ul>
+
+<blockquote><p>The best garage I know sounds like the ride home. This one just took the ride home literally.</p></blockquote>
+
+<h2>What ended up in the pack</h2>
+<p>Low Light Garage has 212 files at 130 to 134 BPM, in F minor and G minor. About a third of it is bus, and the rest is drums, chords and vocal chops recorded at my flat in Tottenham to sit around it. Nothing is generated, and every take says which route and which night it came from.</p>
+<p>It is 14 credits, or $24 as a single pack, and every loop previews in key and at your tempo on the <a href="{theme:url:/}#packs">sounds page</a>.</p>
+<p><em>Dayo Adeyemi, A&amp;R, London</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Doors, indicators and the hum of a London night bus, turned into swing. A pocket recorder and a lot of patient drivers.]]></excerpt:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date><![CDATA[2026-04-23 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-04-23 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[the-n29-night-bus]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/the-n29-night-bus.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A round orange light sending thin rings out into the dark, with three small fading dots below it]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Ten years of Thursday nights on the Maas]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>The first Thursday was in March 2016, in a basement under a bike shop on the Maas. The shop owner let us have it for the price of the electricity, which was fair, because the electricity was mostly ours. We had one sound system, built from two second-hand bass bins and a pair of tops borrowed from a wedding DJ, and a mixing desk from the 1990s that I still use for every drum hit I record.</p>
+<p>Forty people came. Eleven of them played. We stopped at five because the neighbours upstairs had a baby, and we have stopped at five every Thursday since.</p>
+
+<h2>The shared drive</h2>
+<p>The habit that turned into Sublevel started on that first night. Around four, the people still standing began swapping loops. Someone had a drum bounce on a USB stick, someone else had chords from a set that never got finished. By sunrise we had a shared drive with 300 files on it and no rules at all.</p>
+<p>Within a month the drive had rules. You named your files. You wrote the tempo and the key in the name. You only put in things you had played or recorded yourself. And if your loop ended up on someone's record, you got credited. Those four rules are still the four rules of the library, written slightly more politely.</p>
+
+<blockquote><p>Everything we sell today, we learned to sell on a shared drive at sunrise, with nobody paying anybody.</p></blockquote>
+
+<h2>Paying for the room</h2>
+<p>By 2018 the drive was big enough that friends of friends were asking for it. We cut the best of it into Basement Tapes, Vol. 1, put it online as pay what you want, and it covered a year of rent on the basement. That was the moment it stopped being a hobby. Half of what came in went straight to the producers whose sounds were in it, and that split has not changed: half of every credit spent on a pack still goes to its maker, paid monthly.</p>
+
+<h2>What ten years looks like</h2>
+<ul>
+  <li>26 producers and DJs, in Rotterdam, Montréal and London;</li>
+  <li>142 packs and a little over 38,000 sounds in the library;</li>
+  <li>48,000 members, from bedroom producers to labels in Malmö and Mexico City;</li>
+  <li>one Thursday night, same basement, much better speakers.</li>
+</ul>
+<p>The bike shop is a coffee bar now. The owner's daughter runs it, and she still lets us have the basement for the price of the electricity. We pay her properly now, though.</p>
+<p>If you are ever in Rotterdam on a Thursday, come down. The door opens at ten, and the drive is still there. Write to us through the <a href="{theme:url:/contact/}">contact page</a> and we will put your name on the list.</p>
+<p><em>Ines Varga, founder, Rotterdam</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[One basement, one sound system, a shared drive of loops at sunrise. What the first night taught us about selling sounds.]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-03-05 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-03-05 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[ten-years-on-the-maas]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/ten-years-on-the-maas.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A row of thin, pale vertical bars in a dark red glow, cut across the middle by one bright orange line]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Small synths, found sound: building a one-shot kit]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>A one-shot kit looks like the easiest thing we sell. Sixty-four short files, a kick, some snares, a few stabs. In practice it is the pack that takes me longest, because a one-shot has nowhere to hide. A loop can carry a weak hit inside a good groove. A one-shot is the hit, alone, at whatever volume you drag it to.</p>
+
+<h2>Four hundred takes</h2>
+<p>Every kit starts as a mess on the desk in the Rotterdam room. For the last one I recorded a little over 400 sounds across three weeks:</p>
+<ul>
+  <li>a Casio SK-1 from a flea market in Utrecht, sampling its own speaker;</li>
+  <li>a Korg Volca Keys run through a guitar pedal that has lost its label;</li>
+  <li>a metal biscuit tin, a radiator key and the stairwell door of our building;</li>
+  <li>my own hand on the desk, recorded with a contact mic taped under it.</li>
+</ul>
+<p>The small synths give pitch and character. The found sound gives the air around it. Most of my favourite hits in the kit are both at once: a Volca blip layered under the click of the radiator key, so it reads as a note and a texture in the same 200 milliseconds.</p>
+
+<h2>Cutting it down to 64</h2>
+<p>Four hundred becomes 64 in three passes. The first pass is in headphones and throws out anything clipped, noisy in the wrong way or too long to call a one-shot. That usually loses half. The second pass is on the club rig we keep in the basement, at the volume people actually play. Anything that turns to mush on a big system goes, however lovely it sounded on the desk.</p>
+<p>The last pass is the hardest. I play the survivors against a pack from a different producer, usually something of Ines's, and ask whether each one earns a credit. A credit is a real thing to a member on the Starter plan. If I would not spend one on it myself, it does not ship.</p>
+
+<blockquote><p>If I would not spend a credit on a hit myself, it does not leave the desk.</p></blockquote>
+
+<h2>A name and a key</h2>
+<p>Every file that survives gets a name and a key before it leaves the room. Not "perc_017". Something like "tin lid ghost, F sharp". Tuned hits get their root note in the file name, and anything unpitched gets the key it sits best in, so the key finder in the Booth can place it next to your loops without guessing.</p>
+<p>Then Kasper levels the whole kit against the rest of the library, so a hit from this kit and a hit from 2019 land at the same loudness when you swap them.</p>
+<p>You can hear every one of the 64 before you spend anything. Previews play in key and at your project tempo, on the <a href="{theme:url:/}#packs">sounds page</a>.</p>
+<p><em>Aiko Brandt, sound design, Rotterdam</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Every one-shot leaves the desk with a name and a key. How 400 recordings become 64 hits worth a credit each.]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-01-21 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-01-21 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[one-shot-kit]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/one-shot-kit.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Thin lilac arcs spreading like sound waves from a red glow, dotted with small red and white points]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+</channel>
+</rss>

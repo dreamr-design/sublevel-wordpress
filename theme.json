@@ -1,0 +1,119 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "palette": [
+        {
+          "slug": "bg",
+          "name": "Bg",
+          "color": "#08080a"
+        },
+        {
+          "slug": "bg-2",
+          "name": "Bg 2",
+          "color": "#0f0f12"
+        },
+        {
+          "slug": "bg-3",
+          "name": "Bg 3",
+          "color": "#16161a"
+        },
+        {
+          "slug": "bg-4",
+          "name": "Bg 4",
+          "color": "#1e1e23"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#232329"
+        },
+        {
+          "slug": "line-2",
+          "name": "Line 2",
+          "color": "#34343c"
+        },
+        {
+          "slug": "text",
+          "name": "Text",
+          "color": "#f3f1ec"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#a3a0a9"
+        },
+        {
+          "slug": "ember",
+          "name": "Ember",
+          "color": "#ff5a3c"
+        },
+        {
+          "slug": "ember-hi",
+          "name": "Ember Hi",
+          "color": "#ff7a5f"
+        },
+        {
+          "slug": "on-ember",
+          "name": "On Ember",
+          "color": "#0b0b0d"
+        },
+        {
+          "slug": "haze",
+          "name": "Haze",
+          "color": "#4636e0"
+        },
+        {
+          "slug": "lilac",
+          "name": "Lilac",
+          "color": "#9d92ff"
+        },
+        {
+          "slug": "bone",
+          "name": "Bone",
+          "color": "#e8e2d6"
+        }
+      ]
+    },
+    "spacing": {
+      "blockGap": null
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "Funnel Display",
+          "slug": "funnel-display",
+          "fontFamily": "\"Funnel Display\", \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "name": "Funnel Sans",
+          "slug": "funnel-sans",
+          "fontFamily": "\"Funnel Sans\", \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "name": "Fragment Mono",
+          "slug": "fragment-mono",
+          "fontFamily": "\"Fragment Mono\", ui-monospace, Menlo, monospace"
+        }
+      ]
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}
