@@ -11,7 +11,7 @@ A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek an
 
 Sublevel Audio, a fictional label and collective of 26 club producers and DJs (Rotterdam and Montréal, since a 2016 basement Thursday night), selling royalty-free sample packs on a credits subscription (Starter, Producer, Label), a Booth tier of DJ tools (BPM and key finder, Camelot wheel, stem splitter, DJ edits and transitions), and single packs outright. The site is a black club room lit by one ember light and an indigo haze, with CSS-only record sleeves as its only imagery and previews that play like a deck.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/sublevel/preview
+Live demo: https://dreamrdesign.com/websites/sublevel/preview
 
 == Installation ==
 
@@ -23,4 +23,4 @@ Live demo: https://dreamr-design.github.io/dreamr-web/websites/sublevel/preview
 
 == Copyright ==
 
-Sublevel WordPress theme, by Dreamr (https://dreamr-design.github.io/dreamr-web). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
+Sublevel WordPress theme, by Dreamr (https://dreamrdesign.com). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
